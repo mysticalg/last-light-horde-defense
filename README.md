@@ -40,3 +40,5 @@ Original image-generated terrain and transparent character/turret/trap artwork a
 ## Validation
 
 Tested in desktop Edge with a mobile viewport check. Combat, placement, credit rewards, upgrades, selling, repair, pause, restart, blast-wire detonation, and controlled victory/loss/endless transitions passed without page runtime errors. A synthetic 360-zombie simulation/draw check averaged about 2.1ms per frame on the development machine. Full campaign balance, subjective audio quality, and other physical devices remain unverified.
+
+[Buy me a coffee](https://buymeacoffee.com/dhooksterm)
